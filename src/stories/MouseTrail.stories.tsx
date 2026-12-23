@@ -1,6 +1,6 @@
 // Button.stories.ts|tsx
 
-import {ComponentStory, ComponentMeta} from '@storybook/react';
+import type {StoryFn, Meta} from '@storybook/react-vite';
 
 import {MouseTrail} from "../MouseTrail";
 
@@ -33,6 +33,6 @@ export default {
             }
         }
     }
-} as ComponentMeta<typeof MouseTrail>;
+} as Meta<typeof MouseTrail>;
 
-export const Primary: ComponentStory<typeof MouseTrail> = (args) => <MouseTrail {...args}/>;
+export const Primary: StoryFn<typeof MouseTrail> = (args) => <MouseTrail {...args}/>;
